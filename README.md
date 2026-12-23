@@ -5,9 +5,8 @@ administration, DNS, identity management and security monitoring in an
 isolated environment.
 
 > Status: in progress. The domain controller baseline is built and
-> verified; client join, Group Policy hardening and SIEM forwarding are
-> the next phases. This README is updated as each phase is completed —
-> nothing is listed as done until it has been tested.
+> verified, and a Windows client is domain-joined with logon tested.
+> Group Policy hardening and SIEM forwarding are the next phases.
 
 ## Lab design
 
