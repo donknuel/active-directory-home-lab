@@ -21,9 +21,6 @@ Suggested set for the first publish:
 - [ ] `07b-other-user-domain-prompt.png` — the "Other user" screen
       showing "Sign in to: LAB", proving any domain account can log
       on at this machine (no password typed in the shot)
-- [ ] `08-client-whoami.png` — on the client after logon: `whoami`,
-      `whoami /groups` and `ipconfig /all` showing the domain account
-      and DNS pointing at DC01
 
 Add later, as phases complete: OU/group structure, Group Policy
 settings, domain-joined client, Sysmon/Wazuh alerts, incident
