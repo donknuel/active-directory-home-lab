@@ -15,8 +15,7 @@ Suggested set for the first publish:
 - [ ] `05-dcdiag-q.png` — `dcdiag /q` showing SystemLog as the only
       failure, from shutdown events
 - [ ] `06-ad-users-and-computers.png` — lab.local OU structure in ADUC
-      (Admins, Employees, Finance, HR, IT; check usernames are test
-      accounts you are happy to publish)
+      (Admins, Employees, Finance, HR, IT)
 - [ ] `07-domain-user-logon.png` — domain user signing in on the
       separate Windows Pro client VM
 - [ ] `07b-other-user-domain-prompt.png` — the "Other user" screen
